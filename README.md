@@ -36,3 +36,8 @@ How does it work?
 -----------------
 The matrix handling functions live in the .js file starting around line 236. 
 I put some basic documentation in the code. If you need to know more than that then read up on linear algebra and field theory.
+
+Which LFSR architecture is it for?
+----------------------------------
+<img width="582" height="247" alt="image" src="https://github.com/user-attachments/assets/b92c4d2d-4777-49bf-a9a6-b888054beaeb" />
+For more info see my [LFSR Primer]([url](https://www.crossleys.biz/public/LFSR_PRIMER.pdf)).
