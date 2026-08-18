@@ -40,4 +40,5 @@ I put some basic documentation in the code. If you need to know more than that t
 Which LFSR architecture is it for?
 ----------------------------------
 <img width="582" height="247" alt="image" src="https://github.com/user-attachments/assets/b92c4d2d-4777-49bf-a9a6-b888054beaeb" />
-For more info see my [LFSR Primer](https://www.crossleys.biz/public/LFSR_PRIMER.pdf).
+
+For more info see my [LFSR Primer](https://www.crossleys.biz/public/LFSR_Primer.pdf).
