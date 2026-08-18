@@ -317,7 +317,7 @@ function bkm(array) {
         }
     }
     
-    var regStr = length + " bit resister tapped at positions ";
+    var regStr = length + " bit register tapped at positions ";
     var firstTap = true;
     for (i = 1; i <= length; i ++) {
         if (coeff[i]) {
@@ -338,7 +338,7 @@ function bkm(array) {
         tapCoeffStr += coeff[i];
     }
     
-    var recurrenceStr = "recurrence relation: k[t+1] = ";
+    var recurrenceStr = "recurrence relation: k[t] = ";
     var firstRel = true;
     for (i = 1; i <= length; i ++) {
         if (coeff[i]) {
